@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEPT - Feria de Empleos para Preparatorias Técnicas</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración del tema y fuente Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Fondo muy claro */
+        }
+        .text-fept-primary { color: #1e40af; } /* Azul oscuro principal */
+        .bg-fept-primary { background-color: #1e40af; }
+        .text-fept-accent { color: #f97316; } /* Naranja vibrante de acento */
+        .bg-fept-accent { background-color: #f97316; }
+        .shadow-fept { box-shadow: 0 10px 15px -3px rgba(30, 64, 175, 0.1), 0 4px 6px -2px rgba(30, 64, 175, 0.05); }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Encabezado/Navegación -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-fept-primary">FEPT</h1>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#inicio" class="text-gray-600 hover:text-fept-accent transition duration-150">Inicio</a>
+                <a href="#beneficios" class="text-gray-600 hover:text-fept-accent transition duration-150">Beneficios</a>
+                <a href="#detalles" class="text-gray-600 hover:text-fept-accent transition duration-150">Detalles</a>
+                <a href="#registro" class="text-fept-accent hover:text-fept-primary transition duration-150 font-semibold">Regístrate</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden p-2 rounded-lg text-fept-primary hover:bg-gray-100">
+                <!-- Icono de menú (SVG simple) -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Menú Móvil (inicialmente oculto) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <a href="#inicio" class="block px-4 py-2 text-gray-700 hover:bg-fept-primary hover:text-white transition duration-150">Inicio</a>
+            <a href="#beneficios" class="block px-4 py-2 text-gray-700 hover:bg-fept-primary hover:text-white transition duration-150">Beneficios</a>
+            <a href="#detalles" class="block px-4 py-2 text-gray-700 hover:bg-fept-primary hover:text-white transition duration-150">Detalles</a>
+            <a href="#registro" class="block px-4 py-2 bg-fept-accent text-white font-semibold hover:opacity-90 transition duration-150">¡Regístrate Hoy!</a>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Introducción -->
+    <main id="inicio" class="pt-10 pb-16 md:pt-16 md:pb-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <span class="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-wider bg-fept-accent text-white rounded-full mb-3">
+                    Guanajuato: Educación y Oportunidades
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Feria de Empleos para Preparatorias Técnicas
+                </h2>
+                <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+                    FEPT es el **puente** que conecta el talentoso alumnado de preparatorias técnicas en Guanajuato con las mejores empresas locales. Transforma tu educación en tu futuro económico.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#registro" class="px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-fept-primary hover:bg-blue-700 md:py-4 md:text-lg md:px-10 shadow-lg transition duration-300 transform hover:scale-[1.02]">
+                        ¡Únete Gratis!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de Ofertas (Lo que ofrecemos) -->
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Tu Puerta a la Experiencia Profesional</h3>
+                <p class="mt-3 text-lg text-gray-600">En FEPT, te ofrecemos acceso directo a cuatro pilares clave para tu carrera.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Tarjeta 1: Empleos -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-fept-accent transition duration-300 hover:shadow-xl">
+                    <div class="text-fept-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 16v.01M16 12V4"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 16l4-4 4 4M8 21v-5a2 2 0 012-2h4a2 2 0 012 2v5M3 17h18"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-900">Vacantes de Empleo</h4>
+                    <p class="text-gray-600 text-sm">Oportunidades laborales que requieren tus habilidades técnicas, listas para empezar tu carrera.</p>
+                </div>
+
+                <!-- Tarjeta 2: Internships/Prácticas -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-fept-accent transition duration-300 hover:shadow-xl">
+                    <div class="text-fept-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m2-4h1m-1 4h1M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-900">Prácticas Profesionales</h4>
+                    <p class="text-gray-600 text-sm">Aplica tu conocimiento técnico en un ambiente real y gana experiencia valiosa antes de graduarte.</p>
+                </div>
+
+                <!-- Tarjeta 3: Talleres/Workshops -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-fept-accent transition duration-300 hover:shadow-xl">
+                    <div class="text-fept-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37a1.724 1.724 0 002.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-900">Talleres y Capacitación</h4>
+                    <p class="text-gray-600 text-sm">Desarrolla habilidades blandas y técnicas esenciales para el mercado laboral actual con expertos.</p>
+                </div>
+
+                <!-- Tarjeta 4: Networking -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-fept-accent transition duration-300 hover:shadow-xl">
+                    <div class="text-fept-accent mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M12 10a5 5 0 110-10 5 5 0 010 10z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-900">Networking con Líderes</h4>
+                    <p class="text-gray-600 text-sm">Conecta directamente con dueños y reclutadores de las empresas más importantes de la región.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Beneficios (Para Estudiantes y Empresas) -->
+    <section id="beneficios" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-center text-gray-900 sm:text-4xl mb-12">Beneficios para Todos</h3>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Beneficios para Estudiantes -->
+                <div class="bg-white p-8 rounded-2xl shadow-fept border border-blue-100">
+                    <h4 class="text-2xl font-bold text-fept-primary mb-6 flex items-center">
+                        <!-- Ícono para Estudiantes -->
+                        <svg class="w-7 h-7 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        Para Estudiantes
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Costo Cero:</strong> La participación es **completamente gratuita**. Solo necesitas tus ganas de crecer.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Desarrollo de Habilidades:</strong> Accede a talleres que impulsarán tanto tus conocimientos técnicos como tus habilidades blandas.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Oportunidades Reales:</strong> Conéctate con empresas listas para contratar y ofrecerte tu primera experiencia laboral formal.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Beneficios para Empresas -->
+                <div class="bg-white p-8 rounded-2xl shadow-fept border border-orange-100">
+                    <h4 class="text-2xl font-bold text-fept-accent mb-6 flex items-center">
+                        <!-- Ícono para Empresas -->
+                        <svg class="w-7 h-7 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        Para Empresas
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Acceso a Talento Especializado:</strong> Encuentra egresados y estudiantes con perfiles técnicos alineados a las necesidades de la industria.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.247"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Responsabilidad Social Corporativa:</strong> Fortalece tu compromiso con el desarrollo educativo y económico de Guanajuato.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div>
+                                <strong class="font-semibold">Presencia de Marca:</strong> Posiciona tu empresa como líder en la atracción de nuevo talento técnico.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Detalles del Evento -->
+    <section id="detalles" class="bg-fept-primary py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white text-center">
+            <h3 class="text-3xl font-extrabold sm:text-4xl mb-6">Detalles del Gran Evento</h3>
+            <p class="text-lg mb-10 opacity-90 max-w-2xl mx-auto">Marca tu calendario y prepárate. ¡Tu futuro comienza aquí!</p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-12">
+                <!-- Fecha -->
+                <div class="bg-blue-800 p-6 rounded-xl w-full md:w-auto shadow-lg">
+                    <p class="text-5xl font-extrabold text-fept-accent">22</p>
+                    <p class="text-xl font-semibold mt-1">NOVIEMBRE</p>
+                    <p class="text-sm opacity-80">2025</p>
+                </div>
+                <!-- Hora -->
+                <div class="bg-blue-800 p-6 rounded-xl w-full md:w-auto shadow-lg">
+                    <p class="text-3xl font-extrabold">9:00 AM</p>
+                    <p class="text-xl font-semibold mt-1">A 5:00 PM</p>
+                    <p class="text-sm opacity-80">Jornada Completa</p>
+                </div>
+                <!-- Lugar -->
+                <div class="bg-blue-800 p-6 rounded-xl w-full md:w-auto shadow-lg">
+                    <p class="text-2xl font-extrabold">Poliforum León</p>
+                    <p class="text-xl font-semibold mt-1">Guanajuato, México</p>
+                    <p class="text-sm opacity-80">Fácil acceso y amplio espacio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Registro (CTA) -->
+    <section id="registro" class="py-16 md:py-24 bg-white">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">¡Asegura tu Lugar!</h3>
+            <p class="mt-4 text-lg text-gray-600">El registro es gratuito y solo toma unos minutos. No dejes pasar esta oportunidad única de conectar con tu futuro.</p>
+            
+            <form class="mt-8 space-y-4 bg-gray-50 p-6 rounded-xl shadow-lg border border-gray-200">
+                <input type="text" placeholder="Nombre Completo" required
+                       class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fept-accent focus:border-fept-accent">
+                <input type="email" placeholder="Correo Electrónico (Institucional de preferencia)" required
+                       class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fept-accent focus:border-fept-accent">
+                <input type="text" placeholder="Preparatoria Técnica a la que asistes" required
+                       class="w-full p-3 border border-gray-300 rounded-lg focus:ring-fept-accent focus:border-fept-accent">
+                
+                <div class="flex items-center">
+                    <input id="terminos" type="checkbox" required class="h-4 w-4 text-fept-accent focus:ring-fept-accent border-gray-300 rounded">
+                    <label for="terminos" class="ml-2 block text-sm text-gray-600">
+                        Acepto los términos y condiciones de participación.
+                    </label>
+                </div>
+
+                <button type="submit" class="w-full px-4 py-3 border border-transparent text-base font-medium rounded-full text-white bg-fept-accent hover:bg-orange-600 shadow-md transition duration-300 transform hover:scale-[1.01]">
+                    Confirmar Mi Registro Gratuito
+                </button>
+            </form>
+            <p class="mt-4 text-sm text-gray-500">¿Eres una empresa? <a href="#" class="text-fept-primary font-semibold hover:underline">Regístrate aquí.</a></p>
+        </div>
+    </section>
+
+    <!-- Sección de Preguntas Frecuentes (FAQ) -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-center text-gray-900 sm:text-4xl mb-12">Preguntas Frecuentes (FAQ)</h3>
+            
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="font-semibold text-lg cursor-pointer text-gray-800 hover:text-fept-primary">
+                            ¿Tiene algún costo la participación para los estudiantes?
+                        </summary>
+                        <p class="pt-2 text-gray-600 pl-4 border-l-2 border-fept-accent ml-2 mt-2">
+                            ¡No! La participación en FEPT es **completamente gratuita** para todos los estudiantes de preparatorias técnicas. Queremos eliminar barreras para que puedas acceder a las mejores oportunidades.
+                        </p>
+                    </details>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="font-semibold text-lg cursor-pointer text-gray-800 hover:text-fept-primary">
+                            ¿Qué tipo de empresas estarán presentes?
+                        </summary>
+                        <p class="pt-2 text-gray-600 pl-4 border-l-2 border-fept-accent ml-2 mt-2">
+                            Contaremos con una amplia gama de empresas líderes en Guanajuato, principalmente de sectores **manufactureros, automotrices, tecnológicos y de servicios** que requieren perfiles técnicos calificados.
+                        </p>
+                    </details>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="font-semibold text-lg cursor-pointer text-gray-800 hover:text-fept-primary">
+                            ¿Qué debo llevar al evento?
+                        </summary>
+                        <p class="pt-2 text-gray-600 pl-4 border-l-2 border-fept-accent ml-2 mt-2">
+                            Te recomendamos llevar tu identificación de estudiante, varias copias de tu **currículum vitae actualizado** y muchas ganas de hacer *networking*. Vístete de manera semi-formal.
+                        </p>
+                    </details>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <details>
+                        <summary class="font-semibold text-lg cursor-pointer text-gray-800 hover:text-fept-primary">
+                            ¿Cómo se benefician las empresas al participar?
+                        </summary>
+                        <p class="pt-2 text-gray-600 pl-4 border-l-2 border-fept-accent ml-2 mt-2">
+                            Las empresas obtienen acceso directo y exclusivo a una base de talento joven y especializado, fortaleciendo su compromiso social y asegurando la continuidad de personal calificado en su organización.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-xl font-bold mb-3">FEPT - Guanajuato</p>
+            <p class="text-sm text-gray-400 mb-6">Conectando talento, impulsando el futuro de Guanajuato.</p>
+            <div class="flex justify-center space-x-6 text-gray-400">
+                <a href="#" class="hover:text-fept-accent transition duration-150 text-sm">Aviso de Privacidad</a>
+                <a href="#" class="hover:text-fept-accent transition duration-150 text-sm">Contacto</a>
+            </div>
+            <p class="mt-8 text-xs text-gray-500">&copy; 2025 Feria de Empleos para Preparatorias Técnicas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script para el Menú Móvil -->
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Ocultar menú móvil después de hacer clic en un enlace
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
+
